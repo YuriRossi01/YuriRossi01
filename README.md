@@ -16,7 +16,7 @@ Attualmente sto sviluppando un'applicazione **E-commerce**, occupandomi sia del 
 - **⚙️ Backend:** Python, Java
 - **Altri lingguagi:** C
 - **Database:** MySQL
-- **Versionamento:** Git, GitHub
+- **<img src="./git-icon.svg" width="16" height="16" align="absmiddle"/> Versionamento:** Git, GitHub
 - **Autodidatta:** Angular, TypeScript, Tailwind CSS
 
 ---
