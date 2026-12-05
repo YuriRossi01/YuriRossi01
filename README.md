@@ -12,8 +12,8 @@ Attualmente sto sviluppando un'applicazione **E-commerce**, occupandomi sia del 
 
 ### 🛠️ Strumenti e tecnologie
 
-- **🎨 Frontend:** Angular, JavaScript, HTML, CSS
-- **⚙️ Backend:** Python, Java
+- **Frontend:** Angular, JavaScript, HTML, CSS
+- **Backend:** Python, Java
 - **Altri lingguagi:** C
 - **Database:** MySQL
 - **Versionamento:** Git, GitHub
