@@ -1,16 +1,31 @@
-## Hi there 👋
+# HEYLAAA! 👋
 
-<!--
-**YuriRossi01/YuriRossi01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sono Yuri, uno sviluppatore **Junior Full-Stack** laureato in Informatica presso l'Università degli Studi di Verona.
 
-Here are some ideas to get you started:
+Mi piace sviluppare applicazioni, trasformare idee in progetti concreti.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Su cosa sto lavorando
+
+Attualmente sto sviluppando un'applicazione **E-commerce**, occupandomi sia del front-end che del back-end.
+
+---
+
+### 🛠️ Strumenti e tecnologie
+
+- **🎨 Frontend:** Angular, JavaScript, HTML, CSS
+- **⚙️ Backend:** Python, Java
+- **Altri lingguagi:** C
+- **Database:** MySQL
+- **Versionamento:** Git, GitHub
+- **Autodidatta:** Angular, TypeScript, Tailwind CSS
+
+---
+
+### 📫 Contatti
+
+- **GitHub:** [YuriRossi01](https://github.com/YuriRossi01)
+- **LinkedIn:** [yurirossi01](https://www.linkedin.com/in/yurirossi01/)
+
+---
+
+*Sempre in fase di apprendimento, sempre pronto a costruire qualcosa di nuovo.*
